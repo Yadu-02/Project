@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Khand:wght@300;400;500;600;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body
+    class="bg-blue-300 h-screen"
+    style="background-color: #01385b; font-family: Montserrat, sans-serif"
+  >
+    <nav class="flex justify-center items-center p-5 text-white">
+      <div class="w-[90%] flex justify-between">
+        <div class="flex">
+          <h1 class="font-bold text-[30px]">TODO</h1>
+          <h2 class="w-[260px] text-[20px] font-light ms-[60px]">
+            "So many books, So little time
+            <span class="font-bold">-Frank Zappa</span>"
+          </h2>
+        </div>
+        <div class="flex w-[220px] items-center">
+          <div
+            class="bg-white w-[50px] h-[50px] rounded-full me-[30px] overflow-hidden border border-black"
+          >
+            <img
+              class="w-full object-cover"
+              src="./image/download (8).jpeg"
+              alt=""
+            />
+          </div>
+          <div>
+            <h2 class="text-[20px] font-light">Yadukrishnan</h2>
+            <a href="" class="text-yellow-600">Settings</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="flex justify-center h-[85%] mt-5">
+      <div class="todo lg:grid grid-cols-10 w-[90%] h-[90%] sm:flex md:flex">
+        <div
+          class="col-span-2 w-[200px] p-5 flex flex-col gap-4 justify-evenly p-5"
+        >
+          <a
+            href="./add-task.html"
+            class="w-[80%] h-[80px] bg-black hover:bg-white hover:text-black duration-100 animation rounded-[30px] text-white font-bold text-[20px] flex justify-center items-center"
+          >
+            ADD
+            <div
+              class="add w-[40px] h-[40px] bg-yellow-400 rounded-full flex justify-center items-center text-black font-bold ms-3"
+            >
+              <i class="fa-solid fa-plus"></i>
+            </div>
+          </a>
+          <div
+            class="h-[490px] rounded-[20px] pe-0 pb-0 flex flex-col justify-between relative"
+          >
+            <div
+              class="h-[22px] w-full rounded-[20px] absolute bg-blue-100"
+            ></div>
+            <div
+              class="h-[450px] w-[23px] rounded-[20px] absolute z-0 bg-blue-100"
+            ></div>
+            <div
+              class="h-[433px] w-full rounded-[20px] absolute z-1 bottom-0 bg-blue-100"
+            ></div>
+
+            <div class="p-[10px] pe-0 pt-5 z-2">
+              <div
+                class="flex items-center rounded-s-[20px] px-4 py-2 text-white mb-5 bg-gray-900"
+                style="background-color: #01385b"
+              >
+                <h1>Home</h1>
+                <i class="fa-solid fa-angle-right"></i>
+              </div>
+              <div class="flex items-center rounded-lg px-4 py-2 mb-5">
+                <h1>Tasks</h1>
+                <i class="fa-solid fa-angle-right"></i>
+              </div>
+              <div class="flex items-center rounded-lg px-4 py-2 mb-5">
+                <h1>Goals</h1>
+                <i class="fa-solid fa-angle-right"></i>
+              </div>
+            </div>
+            <a
+              href="./login.html"
+              class="flex items-center rounded-lg px-4 py-2 mb-5 z-2"
+            >
+              <h1>Logout</h1>
+              <i class="fa-solid fa-angle-right"></i>
+            </a>
+          </div>
+        </div>
+        <div class="col-span-2 p-3 flex flex-col gap-5">
+          <div
+            class="calendar h-[45%] bg-blue-100 rounded-[20px] p-3 shadow-black shad"
+            style="color: #01385b"
+          >
+            <div class="flex justify-between p-3 pb-1">
+              <div><i class="fa-solid fa-angle-left"></i></div>
+              <div class="">DECEMBER</div>
+              <div><i class="fa-solid fa-angle-right"></i></div>
+            </div>
+            <div class="grid grid-cols-7 gap-2 p-2 h-[70%] font-light">
+              <div class="grid grid-cols-7 col-span-7 text-[10px]">
+                <div
+                  class="col-span-1 rounded-[10px] flex items-center justify-center font-bold"
+                >
+                  SUN
+                </div>
+                <div
+                  class="col-span-1 rounded-[10px] flex items-center justify-center font-bold"
+                >
+                  MON
+                </div>
+                <div
+                  class="col-span-1 rounded-[10px] flex items-center justify-center font-bold"
+                >
+                  TUE
+                </div>
+                <div
+                  class="col-span-1 rounded-[10px] flex items-center justify-center font-bold"
+                >
+                  WED
+                </div>
+                <div
+                  class="col-span-1 rounded-[10px] flex items-center justify-center font-bold"
+                >
+                  THU
+                </div>
+                <div
+                  class="col-span-1 rounded-[10px] flex items-center justify-center font-bold"
+                >
+                  FRI
+                </div>
+                <div
+                  class="col-span-1 rounded-[10px] flex items-center justify-center font-bold"
+                >
+                  SAT
+                </div>
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer text-gray-500 font-medium rounded-[10px] flex items-center justify-center"
+              >
+                30
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                1
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                2
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                3
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center bg-blue-300"
+              >
+                4
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                5
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                6
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                7
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                8
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                9
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                10
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                11
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                12
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                13
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                14
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                15
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                16
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                17
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                18
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                19
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                20
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                21
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                22
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                23
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                24
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                25
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                26
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                27
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                28
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                29
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                30
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer font-medium rounded-[10px] flex items-center justify-center"
+              >
+                31
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer text-gray-500 font-medium rounded-[10px] flex items-center justify-center"
+              >
+                1
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer text-gray-500 font-medium rounded-[10px] flex items-center justify-center"
+              >
+                2
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer text-gray-500 font-medium rounded-[10px] flex items-center justify-center"
+              >
+                3
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer text-gray-500 font-medium rounded-[10px] flex items-center justify-center"
+              >
+                4
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer text-gray-500 font-medium rounded-[10px] flex items-center justify-center"
+              >
+                5
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer text-gray-500 font-medium rounded-[10px] flex items-center justify-center"
+              >
+                6
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer text-gray-500 font-medium rounded-[10px] flex items-center justify-center"
+              >
+                7
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer text-gray-500 font-medium rounded-[10px] flex items-center justify-center"
+              >
+                8
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer text-gray-500 font-medium rounded-[10px] flex items-center justify-center"
+              >
+                9
+              </div>
+              <div
+                class="col-span-1 text-[13px] hover:bg-blue-200 cursor-pointer text-gray-500 font-medium rounded-[10px] flex items-center justify-center"
+              >
+                10
+              </div>
+            </div>
+          </div>
+          <div class="calendar h-[50%] bg-blue-100 rounded-[20px] px-5 pt-2">
+            <div class="mb-[100px] font-bold" style="color: #01385b">
+              <div class="">
+                <div class="flex items-center">
+                  <span class="text-[50px]">04</span>
+                  <div class="ms-2">
+                    <div class="italic">December</div>
+                    <div class="text-[19px]">2025</div>
+                  </div>
+                </div>
+                <div class="mt-6">
+                  <h2 class="font-medium">TODAY'S PROGRESS</h2>
+                  <div class="w-full bg-blue-300 rounded-full h-[4px] mt-4">
+                    <div
+                      class="bg-blue-700 h-[4px] rounded-full"
+                      style="width: 45%"
+                    ></div>
+                  </div>
+                </div>
+                <div class="mt-6">
+                  <h2 class="font-medium">MONTHLY PROGRESS</h2>
+                  <div class="w-full bg-blue-300 rounded-full h-[4px] mt-4">
+                    <div
+                      class="bg-blue-700 h-[4px] rounded-full"
+                      style="width: 21%"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-span-3 p-3">
+          <div class="bg-blue-100 h-full w-full rounded-[20px] p-5">
+            <h1 class="mb-5 font-bold ms-2" style="color: #01385b">
+              TODAY'S tasks
+            </h1>
+            <div class="flex flex-col gap-3">
+              <div class="w-full p-5 bg-white rounded-lg flex justify-between">
+                <h2>Workout</h2>
+                <div
+                  class="w-[25px] h-[25px] rounded-full border content-center"
+                >
+                  <i class="fa-solid fa-check"></i>
+                </div>
+              </div>
+              <div class="w-full p-5 bg-white rounded-lg flex justify-between">
+                Attend meeting
+                <div
+                  class="w-[25px] h-[25px] rounded-full border content-center"
+                >
+                  <i class="fa-solid fa-check"></i>
+                </div>
+              </div>
+              <div class="w-full p-5 bg-white rounded-lg flex justify-between">
+                Prepare meal
+                <div
+                  class="w-[25px] h-[25px] rounded-full border content-center"
+                ></div>
+              </div>
+              <div class="w-full p-5 bg-white rounded-lg flex justify-between">
+                Project Work
+                <div
+                  class="w-[25px] h-[25px] rounded-full border content-center"
+                ></div>
+              </div>
+              <div
+                class="w-full h-[200px] p-5 bg-blue-300 rounded-lg flex justify-between"
+              >
+                Project Work
+                <div
+                  class="w-[25px] h-[25px] rounded-full border content-center"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-span-3 p-3">
+          <div
+            class="ambient h-full bg-white rounded-[20px] p-3 grid grid-cols-2 gap-[30px]"
+            style="
+              background-image: url(./image/new.jpeg);background-size: cover;background-repeat: no-repeat;background-position: center;">
+            <div
+              class="col-span-2 h-[120px] rounded-[20px] p-2 flex border border-2 border-white bg-white"
+            >
+              <div
+                class="w-[100px] h-full bg-black border rounded-full overflow-hidden"
+              >
+                <img class="object-cover w-full" src="./image/spotify.jpeg" alt="">
+              </div>
+              <div class="ms-3 w-[70%]">
+                <div class="flex justify-between">
+                  <div class="">
+                    <h2 class="font-medium mb-0 text-[14px]">Songgg..</h2>
+                    <h3 class="mt-0 text-[10px]">spotify</h3>
+                  </div>
+                  <div class="flex justify-between">
+                    <i class="fa-solid fa-heart"></i>
+                  </div>
+                </div>
+                <div class="mt-3 h-[4%] bg-blue-200 w-full rounded-lg">
+                  <div
+                    class="w-[75%] bg-black h-full rounded-lg flex items-center"
+                  >
+                    <div
+                      class="w-[10px] h-[10px] rounded-full bg-black ms-auto"
+                    ></div>
+                  </div>
+                  <div class="flex justify-between mt-4">
+                    <i class="fa-solid fa-shuffle"></i>
+                    <i class="fa-solid fa-backward-step"></i>
+                    <i class="fa-solid fa-pause"></i>
+                    <i class="fa-solid fa-forward-step"></i>
+                    <i class="fa-solid fa-retweet rotate-90"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-span-1 rounded-[20px] h-[120px] bg-white"></div>
+            <div class="col-span-1 rounded-[20px] h-[120px]"></div>
+            <div class="col-span-1 rounded-[20px] h-[120px] bg-white"></div>
+            <div class="col-span-1 rounded-[20px] h-[120px] bg-white"></div>
+            <div class="col-span-2 rounded-[20px] h-[120px] bg-white"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

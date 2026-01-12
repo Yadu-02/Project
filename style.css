@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@source "../node_modules/flowbite-datepicker";
+body
+{
+     background-image: url(./image/WhatsApp\ Image\ 2025-11-24\ at\ 13.37.38_537ab7eb.jpg);
+    background-size: cover;      /* Makes it fill the screen */
+    background-repeat: no-repeat; /* Prevents repeating */
+    background-position: center;
+}
+
+.shad
+{
+    box-shadow: 0 0 5px rgb(71, 71, 255);
+}
+.ambient
+{
+    background-image: url(./image/sky.jpg);
+    background-size: cover;      /* Makes it fill the screen */
+    background-repeat: no-repeat; /* Prevents repeating */
+    background-position: center;
+}
